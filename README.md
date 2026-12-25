@@ -37,10 +37,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Prefix Sum
 |  |
