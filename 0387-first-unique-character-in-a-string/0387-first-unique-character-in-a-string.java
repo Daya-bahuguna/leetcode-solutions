@@ -1,17 +1,18 @@
 class Solution {
     public int firstUniqChar(String s) {
-        int[] freq = new int[26];
-
-        for (int i = 0; i < s.length(); i++) {
-            freq[s.charAt(i) - 'a']++;
-        }
-
-        for (int k = 0; k < s.length(); k++) {
-            if (freq[s.charAt(k) - 'a'] == 1) {
-                return k;   
+        HashMap<Character,Integer> tag=new HashMap<>();
+        for (int i=0; i<s.length();i++){
+            if(tag.containsKey(s.charAt(i))){
+                tag.put(s.charAt(i),tag.get(s.charAt(i))+1);
+            }
+            else{
+                tag.put(s.charAt(i),1);
             }
         }
+        for (int j=0; j<s.length();j++){
+            if(tag.get(s.charAt(j))==1) return j;
 
+        }
         return -1;
     }
 }
