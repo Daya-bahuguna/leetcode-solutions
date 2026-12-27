@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0204-count-primes) |
+| [3894-traffic-signal-color](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0344-reverse-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3894-traffic-signal-color](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -86,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0217-contains-duplicate) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
