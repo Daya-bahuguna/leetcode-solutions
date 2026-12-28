@@ -1,28 +1,22 @@
 class Solution {
     public boolean uniqueOccurrences(int[] arr) {
-        HashMap<Integer,Integer> tag= new HashMap<>();
-        for (int i=0 ; i<arr.length; i++){
-            if(tag.containsKey(arr[i])){
-                tag.put(arr[i],tag.get(arr[i])+1);
-            }
-            else{
-                tag.put(arr[i],1);
-            }
-        }
-        Arrays.sort(arr);
-        ArrayList<Integer> yo = new ArrayList<>();
-        for(int i=0; i<arr.length; i++){
-            if(yo.contains(arr[i])==false){
-                yo.add(arr[i]);
+        HashMap<Integer, Integer> tag = new HashMap<>();
+        for (int i = 0; i < arr.length; i++) {
+            if (tag.containsKey(arr[i])) {
+                tag.put(arr[i], tag.get(arr[i]) + 1);
+            } else {
+                tag.put(arr[i], 1);
             }
         }
-        for (int i=0; i<yo.size(); i++){
-            for(int j=i+1; j<yo.size(); j++){
-                if(tag.get(yo.get(i)).equals(tag.get(yo.get(j)))){
-                    return false;
-                }
+
+        HashMap<Integer, Integer> ntag = new HashMap<>();
+        for (int key : tag.keySet()){
+            if (ntag.containsKey(tag.get(key))){
+                return false;   
             }
+            ntag.put(tag.get(key), 1);
         }
+
         return true;
     }
 }
