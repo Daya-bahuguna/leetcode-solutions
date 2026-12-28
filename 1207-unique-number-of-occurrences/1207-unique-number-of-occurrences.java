@@ -12,7 +12,7 @@ class Solution {
         Arrays.sort(arr);
         ArrayList<Integer> yo = new ArrayList<>();
         for(int i=0; i<arr.length; i++){
-            while(yo.contains(arr[i])==false){
+            if(yo.contains(arr[i])==false){
                 yo.add(arr[i]);
             }
         }
