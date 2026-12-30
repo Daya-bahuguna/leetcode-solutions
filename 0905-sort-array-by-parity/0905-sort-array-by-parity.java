@@ -1,20 +1,16 @@
 class Solution {
     public int[] sortArrayByParity(int[] nums) {
-        int[] result = new int[nums.length];
         int i=0;
         int j=nums.length-1;
-        for(int k=0; k<nums.length; k++){
-            //while(i<j){
-                if(nums[k]%2==0){
-                    result[i]=nums[k];
-                    i++;
-                }
-                else{
-                    result[j]=nums[k];
-                    j--;
-                }
-            //}
+        while(i<j){
+            if(nums[i]%2>nums[j]%2){
+                int temp=nums[i];
+                nums[i]=nums[j];
+                nums[j]=temp;
+            }
+            if(nums[i]%2==0) i++;
+            if(nums[j]%2!=0) j--;
         }
-        return result;
+        return nums;
     }
 }
