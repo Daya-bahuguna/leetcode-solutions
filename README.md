@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1470-shuffle-the-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/2574-left-and-right-sum-differences) |
 ## Math
 |  |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0500-keyboard-row](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0500-keyboard-row) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Simulation
 |  |
 | ------- |
@@ -127,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
