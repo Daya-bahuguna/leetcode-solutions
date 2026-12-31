@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1470-shuffle-the-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1470-shuffle-the-array) |
+| [1672-richest-customer-wealth](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/2574-left-and-right-sum-differences) |
@@ -151,4 +152,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/Daya-bahuguna/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
