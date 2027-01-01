@@ -3,17 +3,16 @@ class Solution {
         int c=0;
         int max=0;
         for (int i=0; i<nums.length; i++){
-            if(nums[i]==1){
-                c++;
+            c=(c+nums[i])*nums[i];
                 if(c>max){
                     max=c;
                 }
             }
               
-            else{
-                c=0;
-            }
-        }
+            //else{
+                //c=0;
+            //}
+        
         return max;
     }
 }
