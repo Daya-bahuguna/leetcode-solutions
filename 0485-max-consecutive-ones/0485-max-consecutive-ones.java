@@ -5,11 +5,12 @@ class Solution {
         for (int i=0; i<nums.length; i++){
             if(nums[i]==1){
                 c++;
+                if(c>max){
+                    max=c;
+                }
             }
-            if(c>max){
-                max=c;
-            }
-            if(nums[i]==0){
+              
+            else{
                 c=0;
             }
         }
